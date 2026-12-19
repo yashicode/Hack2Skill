@@ -1,0 +1,61 @@
+event_date,title,description,category,project_name,amount,currency,duration_minutes
+2026-01-05,Gym session,Upper body,Exercise,,,,45
+2026-01-06,Project kickoff,Planned milestones for Hack demo,Work,Hack Demo,,,90
+2026-01-09,Study group,Linear algebra revision,Study,,,,120
+2026-01-12,Team sync,Weekly status,Work,Hack Demo,,,30
+2026-01-12,Team sync,Weekly status,Work,Hack Demo,,,30
+2026-01-15,Groceries,Weekly shopping,Expense,,85.00,AED,
+2026-01-20,Gym session,Legs,Exercise,,,,50
+2026-01-22,Journal,Reflection on first month,Reflection,,,,20
+2026-01-28,Subscription,Cloud storage,Expense,,35.00,USD,
+2026-02-03,Research reading,Paper on protein allergenicity,Study,Biotech Research,,,75
+2026-02-07,Team sync,Weekly status,Work,Hack Demo,,,30
+2026-02-10,Workshop,Intro to ML,Study,,,,180
+2026-02-14,Dinner with friends,,Social,,120.00,AED,
+2026-02-18,Gym session,Cardio,Exercise,,,,40
+2026-02-25,Bug fix,Login issue resolved,Work,Hack Demo,,,60
+2026-03-02,Hackathon,48-hour build,Project,Hack Demo,,,
+2026-03-03,Hackathon,Demo presentation,Project,Hack Demo,,,180
+2026-03-05,Gym session,Upper body,Exercise,,,,45
+2026-03-09,Study session,Statistics,Study,,,,90
+2026-03-12,Conference ticket,Regional AI event,Expense,,250.00,AED,
+2026-03-16,Team sync,Post-hackathon review,Work,Hack Demo,,,45
+2026-03-20,Journal,Notes on hackathon lessons,Reflection,,,,25
+2026-03-27,Research meeting,Discussion of allergen dataset,Work,Biotech Research,,,60
+2026-04-02,Gym session,Legs,Exercise,,,,50
+2026-04-06,Study session,Deep learning basics,Study,,,,120
+2026-04-10,Client demo,Prototype walkthrough,Work,Client Prototype,,,60
+2026-04-14,Software licence,Design tool,Expense,,42.00,USD,
+2026-04-21,Prototype build,Frontend pages,Work,Client Prototype,,,240
+2026-04-28,Journal,Notes on prototype feedback,Reflection,,,,20
+2026-05-04,Gym session,Cardio,Exercise,,,,40
+2026-05-11,Research meeting,Data cleaning plan,Work,Biotech Research,,,60
+2026-05-18,Study session,Model evaluation,Study,,,,150
+2026-05-25,Client review,Feedback on prototype,Work,Client Prototype,,,45
+2026-06-03,Gym session,Upper body,Exercise,,,,45
+2026-06-08,Study session,Transformers reading,Study,,,,90
+2026-06-15,Team sync,Mid-year check,Work,Hack Demo,,,30
+2026-06-22,Groceries,Weekly shopping,Expense,,95.00,AED,
+2026-06-27,Journal,Mid-year notes,Reflection,,,,30
+2026-07-06,Summer school,Lecture and lab,Study,,,,300
+2026-07-13,Summer school,Lab project,Study,,,,240
+2026-07-20,Summer school,Final presentation,Study,,,,120
+2026-07-27,Travel,Flight to conference,Expense,,780.00,AED,
+2026-09-02,Research meeting,Results review,Work,Biotech Research,,,60
+2026-09-08,Gym session,Legs,Exercise,,,,50
+2026-09-15,Study session,Thesis outline,Study,,,,120
+2026-09-22,Client review,Phase 2 planning,Work,Client Prototype,,,60
+2026-10-06,Gym session,Cardio,Exercise,,,,40
+2026-10-13,Workshop,Teaching prep,Work,Teaching,,,180
+2026-10-20,Teaching session,Students first lab,Work,Teaching,,,90
+2026-10-27,Subscription,Cloud storage,Expense,,35.00,USD,
+2026-11-03,Application draft,Master's statement,Study,,,,150
+2026-11-10,Gym session,Upper body,Exercise,,,,45
+2026-11-17,Team sync,Year-end planning,Work,Hack Demo,,,30
+2026-11-24,Groceries,Weekly shopping,Expense,,110.00,AED,
+2026-12-01,Journal,Start of final month,Reflection,,,,25
+2026-12-08,Research meeting,Paper revision plan,Work,Biotech Research,,,60
+2026-12-15,Gym session,Legs,Exercise,,,,50
+,Undated note,Idea for next year,Reflection,,,,
+2026-12-18,Project review,Next-year scope,Work,Teaching,,,
+05/30/2026,Slash date test,Should be rejected,Work,,,,30
